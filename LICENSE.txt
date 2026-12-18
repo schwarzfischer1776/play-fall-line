@@ -1,0 +1,25 @@
+Fall Line Personal Play License
+
+Copyright © 2026 schwarzfischer1776. All rights reserved.
+
+You may run the official, unmodified Fall Line browser game for personal,
+noncommercial play. You may make the copies needed to play on your own
+devices, including saving the official build for offline play. You may
+share a link to the official game.
+
+The copyright holder reserves all other rights in the original game,
+including its code, artwork, audio and other protected content. Unless
+you have the holder's prior written permission, you may not copy the
+game beyond what is allowed above, redistribute it, host it elsewhere,
+modify it, create derivative works, extract or reuse its assets, sell it,
+sublicense it or otherwise exploit it commercially. Keep the copyright
+and license notices intact.
+
+These terms do not limit rights you have under applicable law or rights
+granted independently under GitHub's Terms of Service. Third-party
+materials remain under their own licenses. The browser build includes
+the notices for Three.js and the bundled fonts under How to play.
+
+To the extent permitted by law, the game is provided as is, without
+warranty. Nothing in these terms excludes liability that cannot lawfully
+be excluded.
